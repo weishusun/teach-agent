@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="atelier">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="leaf.svg">
+  <title>知遇 · 个人学习室</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-area">
+      <button type="button" class="brand-btn" data-act="home" title="回到教学对话">
+        <span class="brand-seal">知</span>
+        <strong class="brand-name">知遇</strong>
+      </button>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span id="subtitle" class="brand-sub">个人学习室</span>
+    </div>
+
+    <nav id="nav" class="pill-nav" aria-label="主导航"></nav>
+
+    <div class="top-right">
+      <button type="button" id="modelChip" class="model-chip" data-act="config" title="切换或配置模型"></button>
+      <button type="button" id="themeToggle" class="icon-circle" data-act="toggle_theme" title="切换素白画廊 / 黑曜石工坊" aria-label="切换主题"></button>
+      <button type="button" class="icon-circle" data-page="设置" id="settingsBtn" title="设置" aria-label="设置"></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="subbar" id="subbar">
+      <div class="subbar-left">
+        <h1 id="title">教学对话</h1>
+      </div>
+      <div id="tools" class="subbar-tools"></div>
+    </div>
+    <section id="view"></section>
+  </main>
+
+  <div id="dropzone" class="dropzone" hidden>
+    <div class="dropzone-card">
+      <div class="dropzone-ico" id="icoDrop"></div>
+      <strong>松开即可添加学习资料</strong>
+      <p>支持文本 PDF、TXT 与 Markdown，单份 12 MB 以内</p>
+    </div>
+  </div>
+
+  <dialog id="dialog">
+    <form id="form">
+      <div class="dialog-head">
+        <h2 id="dt"></h2>
+        <button type="button" class="icon-close" id="closeDialog" aria-label="关闭">×</button>
+      </div>
+      <div id="fields"></div>
+      <div class="actions">
+        <button type="button" id="cancel">取消</button>
+        <button class="primary">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

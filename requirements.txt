@@ -1,0 +1,5 @@
+markdown-it-py==4.2.0
+pypdf==6.16.1
+Pillow==12.3.0
+pywin32==311
+requests==2.33.0
